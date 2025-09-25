@@ -69,7 +69,7 @@ class BulkPublicUploader:
         mime_type, _ = mimetypes.guess_type(file_path)
         return mime_type or 'application/octet-stream'
 
-    def scan_directory(self, directory: str, max_file_size: int = 100 * 1024 * 1024) -> List[str]:
+    def scan_directory(self, directory: str, max_file_size: int = 200 * 1024 * 1024) -> List[str]:
         """Nested folderlarni skanlab, qo'llab-quvvatlanadigan fayllarni topadi"""
         supported_files = []
         
