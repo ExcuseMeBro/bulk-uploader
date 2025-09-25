@@ -15,7 +15,7 @@ import argparse
 from datetime import datetime
 
 class BulkPublicUploader:
-    def __init__(self, api_url: str = "https://bonbackend.omadligrouphq.com/api/files/public-upload/"):
+    def __init__(self, api_url: str = "https://localhost:8000/api/files/public-upload/"):
         self.api_url = api_url
         self.supported_extensions = {
             # Hujjatlar
